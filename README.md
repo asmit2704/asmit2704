@@ -1,151 +1,150 @@
 <!--
   ASMIT PATIL | GitHub Profile README
-  Profile repository: https://github.com/asmit2704/asmit2704
-  Visual system: Graphite / Emerald / Violet / Soft Silver
+  Repository: https://github.com/asmit2704/asmit2704
+  Design: Text-only / Graphite / Emerald / Violet
+  No embedded images, image badges, external banners, or third-party stat cards.
 -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14532D,55:166534,100:6D28D9&height=210&section=header&text=ASMIT%20PATIL&fontSize=54&fontColor=F8FAFC&fontAlignY=36&desc=CYBERSECURITY%20%7C%20SECURITY%20OPERATIONS%20%7C%20DFIR%20%7C%20CLOUD%20SECURITY&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Asmit Patil - Cybersecurity and Security Engineering" />
-</p>
 
 <div align="center">
 
-### Computer Engineering Undergraduate · Cybersecurity & Security Research
+# ASMIT PATIL
 
-**I build, investigate, and document practical security systems.**
+### Cybersecurity · Security Operations · Digital Forensics · Cloud Security
 
-<p>
-  <a href="https://www.linkedin.com/in/asmit-patil-544612249/"><img src="https://img.shields.io/badge/LinkedIn-Connect-334155?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@asmitupatil2005"><img src="https://img.shields.io/badge/Medium-Writing-6D28D9?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="mailto:asmitupatil2005@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/asmit2704"><img src="https://img.shields.io/badge/GitHub-Repositories-292524?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
+**Computer Engineering Undergraduate | Security Researcher in Progress | India**
+
+[LinkedIn](https://www.linkedin.com/in/asmit-patil-544612249/) · [Medium](https://medium.com/@asmitupatil2005) · [Email](mailto:asmitupatil2005@gmail.com) · [GitHub Repositories](https://github.com/asmit2704?tab=repositories)
+
+*Investigate rigorously. Engineer responsibly. Keep learning.*
 
 </div>
 
 ---
 
-## Professional Snapshot
+## Professional Profile
 
-I'm **Asmit Patil**, a B.E. Computer Engineering undergraduate at **D. Y. Patil College of Engineering, Pune, India**, graduating in 2027. My technical interests centre on **security operations, threat detection, incident response, digital forensics, and cloud security**.
+I'm **Asmit Patil**, a B.E. Computer Engineering undergraduate at **D. Y. Patil College of Engineering, Pune, India**, graduating in 2027. My technical interests focus on **cybersecurity, security operations, threat detection, incident response, digital forensics, and cloud security**.
 
-I learn through implementation: building Python security utilities, examining Windows and network telemetry, experimenting with SIEM workflows, and documenting investigation findings. I am especially interested in the connection between system behaviour, observable evidence, detection logic, and incident response.
+I learn by building and documenting practical systems: Python-based detection prototypes, Windows event investigations, network traffic analysis, forensic collection utilities, and security labs. I am particularly interested in how system activity becomes observable evidence, how defenders can detect suspicious behaviour, and how investigation workflows can be made more repeatable.
 
-My longer-term direction is cloud and systems security, with an emphasis on secure infrastructure, practical research, and engineering solutions that can be tested and explained.
+My longer-term direction is cloud and systems security, with an emphasis on secure infrastructure, applied research, and engineering solutions that can be tested, explained, and independently reproduced.
 
-| Profile area | Current direction |
+## Portfolio Dashboard
+
+| Portfolio dimension | Current evidence |
 |---|---|
-| Education | B.E. Computer Engineering · D. Y. Patil College of Engineering, Pune · Expected 2027 |
-| Primary focus | Cybersecurity, SOC operations, DFIR |
-| Developing focus | Cloud security, threat hunting, security automation |
-| Core language | Python |
-| Investigation tooling | Splunk, Wireshark, Windows Event Viewer, VirusTotal, AbuseIPDB |
-| Research interests | Confidential computing, runtime isolation, cloud-native security, AI-assisted security |
+| Primary focus | SOC operations, threat detection, DFIR, and cloud security |
+| Security engineering | Mini SIEM, forensic triage collector, SOC lab, log and packet investigations |
+| Research | Two Springer papers published; additional research in progress |
+| Conference | AegisConf accepted for oral/full-paper presentation at ESIC 2027 |
+| Core implementation language | Python |
+| Investigation environment | Splunk, Wireshark, Windows Event Viewer, VirusTotal, AbuseIPDB |
 | Academic direction | Graduate study in cybersecurity / computer security, target Fall 2028 |
+| Current development priority | Reproducible projects, stronger testing, research documentation, and cloud-security depth |
+
+> This is a qualitative portfolio dashboard, not a claim of certifications, production deployment, or independently verified performance metrics.
 
 ## Research & Publications
 
-I am interested in applied security research that bridges systems concepts and practical deployment challenges.
-
 ### AegisConf: Attestation-Bound Runtime Isolation for Multi-Tenant Confidential LLM Serving in Untrusted Clouds
 
-- **Conference:** ESIC 2027, UCSI University, Malaysia
-- **Status:** Accepted for oral/full-paper presentation, scheduled for May 14-16, 2027
-- **Research themes:** Confidential computing, trusted execution environments, remote attestation, runtime isolation, and multi-tenant LLM serving
-- **Technical context:** Intel TDX, AMD SEV-SNP, eBPF, Kubernetes, and vLLM serving workflows
-- **Publication note:** The paper was recommended for possible proceedings submission to IEEE Xplore. Proceedings publication and indexing are not claimed as confirmed.
+- **Conference:** ESIC 2027, UCSI University, Malaysia.
+- **Status:** Accepted for oral/full-paper presentation, scheduled for May 14-16, 2027.
+- **Research themes:** Confidential computing, trusted execution environments, remote attestation, runtime isolation, and multi-tenant LLM serving.
+- **Technical context:** Intel TDX, AMD SEV-SNP, eBPF, Kubernetes, and vLLM serving workflows.
+- **Publication note:** The paper was recommended for possible proceedings submission to IEEE Xplore. Proceedings publication and IEEE Xplore indexing are not claimed as confirmed.
 
-**Publication record:** Two Springer papers published. Additional research work is in progress. Publication titles, DOI links, and author pages should be added here as the final public records are available.
+**Publication record:** Two Springer papers published. Additional research work is in progress. I will add the exact publication titles, DOI links, and publisher pages here as the final public records are consolidated.
 
-My research interests include:
+### Research interests
 
-- Cloud and systems security
-- Confidential computing and trusted execution environments
-- Runtime and workload isolation
-- Digital forensics and incident response
-- Security automation and AI-assisted investigation
+- Cloud and systems security.
+- Confidential computing and trusted execution environments.
+- Runtime and workload isolation.
+- Digital forensics and incident response.
+- Security automation and AI-assisted investigation.
 
 ## Featured Security Projects
 
-The projects below are based on my public repositories. Each description reflects the repository's current documented implementation or lab scope.
+The descriptions below reflect the current public repository documentation and implementation. Lab plans and unfinished components are identified as such.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>01 · Mini SIEM Detection & Alerting Platform</h3>
-      <a href="https://github.com/asmit2704/mini-siem-python"><img src="https://img.shields.io/badge/VIEW%20PROJECT-166534?style=flat-square&logo=github&logoColor=white" alt="View Mini SIEM" /></a>
-      <p>A Python-based SIEM prototype that parses sample security logs, evaluates detection rules, classifies alert severity, maps detections to MITRE ATT&CK, and generates incident reports.</p>
+      <a href="https://github.com/asmit2704/mini-siem-python">View repository</a>
+      <p>A Python SIEM prototype that parses sample security logs, evaluates detection rules, classifies alert severity, maps detections to MITRE ATT&CK, and generates incident reports.</p>
       <ul>
-        <li>SSH brute-force detection from authentication logs</li>
-        <li>Windows user-creation and privileged-login detections</li>
-        <li>Severity-labelled alerts and MITRE technique references</li>
-        <li>Text-based incident report generation</li>
+        <li>SSH brute-force detection from authentication logs.</li>
+        <li>Windows user-creation and privileged-login detections.</li>
+        <li>Severity-labelled alerts and MITRE technique references.</li>
+        <li>Text-based incident report generation.</li>
       </ul>
-      <sub><b>Python · Log Analysis · Detection Engineering · MITRE ATT&CK</b></sub>
+      <p><sub>Python · Log Analysis · Detection Engineering · MITRE ATT&CK</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 · Automated Forensic Triage Collector</h3>
-      <a href="https://github.com/asmit2704/automated-forensic-triage-collector"><img src="https://img.shields.io/badge/VIEW%20PROJECT-166534?style=flat-square&logo=github&logoColor=white" alt="View Forensic Triage Collector" /></a>
+      <a href="https://github.com/asmit2704/automated-forensic-triage-collector">View repository</a>
       <p>A Windows-focused DFIR utility for collecting useful host artifacts during authorized investigations and packaging the results into a timestamped archive.</p>
       <ul>
-        <li>System, user, and running-process information</li>
-        <li>Network configuration and active connections</li>
-        <li>Windows event logs and registry information</li>
-        <li>Compressed, timestamped collection output</li>
+        <li>System, user, and running-process information.</li>
+        <li>Network configuration and active connections.</li>
+        <li>Windows event logs and registry information.</li>
+        <li>Compressed, timestamped collection output.</li>
       </ul>
-      <sub><b>Python · Windows · Digital Forensics · Incident Response</b></sub>
+      <p><sub>Python · Windows · Digital Forensics · Incident Response</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>03 · SOC Detection Engineering Lab</h3>
-      <a href="https://github.com/asmit2704/SOC-Detection-Engineering-Lab"><img src="https://img.shields.io/badge/VIEW%20LAB-6D28D9?style=flat-square&logo=github&logoColor=white" alt="View SOC Lab" /></a>
+      <a href="https://github.com/asmit2704/SOC-Detection-Engineering-Lab">View repository</a>
       <p>A developing home-lab environment for controlled attack simulation, Linux log collection, Splunk ingestion, detection development, and incident investigation.</p>
       <ul>
-        <li>Kali Linux as a controlled testing machine</li>
-        <li>Ubuntu Server as the log-generating system</li>
-        <li>Splunk Enterprise for search and investigation workflows</li>
-        <li>Documented scenarios for SSH brute force, scanning, password spraying, and reverse-shell activity</li>
+        <li>Kali Linux as the controlled testing machine.</li>
+        <li>Ubuntu Server as the log-generating system.</li>
+        <li>Splunk Enterprise for search and investigation workflows.</li>
+        <li>Documented scenarios for SSH brute force, scanning, password spraying, and reverse-shell activity.</li>
       </ul>
-      <sub><b>Kali Linux · Ubuntu · Splunk · Detection Engineering</b></sub>
+      <p><sub>Kali Linux · Ubuntu · Splunk · Detection Engineering</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>04 · Windows Event Log Analysis</h3>
-      <a href="https://github.com/asmit2704/windows-event-log-analysis"><img src="https://img.shields.io/badge/VIEW%20INVESTIGATION-166534?style=flat-square&logo=github&logoColor=white" alt="View Windows Event Log Analysis" /></a>
-      <p>A practical investigation of Windows Security logs, focusing on authentication activity and the interpretation of important security events.</p>
+      <a href="https://github.com/asmit2704/windows-event-log-analysis">View repository</a>
+      <p>A practical investigation of Windows Security logs, focusing on authentication activity and interpretation of important security events.</p>
       <ul>
-        <li><code>4624</code> - Successful logon</li>
-        <li><code>4625</code> - Failed logon</li>
-        <li><code>4634</code> - Logoff</li>
-        <li><code>4672</code> - Special privileges assigned</li>
+        <li><code>4624</code> - Successful logon.</li>
+        <li><code>4625</code> - Failed logon.</li>
+        <li><code>4634</code> - Logoff.</li>
+        <li><code>4672</code> - Special privileges assigned.</li>
       </ul>
-      <sub><b>Windows 11 · Event Viewer · Log Analysis · Security Triage</b></sub>
+      <p><sub>Windows 11 · Event Viewer · Log Analysis · Security Triage</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>05 · Phishing Email Header Analysis</h3>
-      <a href="https://github.com/asmit2704/phishing-email-header-analysis"><img src="https://img.shields.io/badge/VIEW%20INVESTIGATION-6D28D9?style=flat-square&logo=github&logoColor=white" alt="View Phishing Email Header Analysis" /></a>
+      <a href="https://github.com/asmit2704/phishing-email-header-analysis">View repository</a>
       <p>An email investigation exercise covering header inspection, sender authentication, reputation checks, URL review, and evidence-based reporting.</p>
       <ul>
-        <li>SPF, DKIM, and DMARC validation</li>
-        <li>Sender IP and domain inspection</li>
-        <li>AbuseIPDB and VirusTotal reputation checks</li>
-        <li>URL review and investigation notes</li>
+        <li>SPF, DKIM, and DMARC validation.</li>
+        <li>Sender IP and domain inspection.</li>
+        <li>AbuseIPDB and VirusTotal reputation checks.</li>
+        <li>URL review and investigation notes.</li>
       </ul>
-      <sub><b>Email Security · Threat Intelligence · IOC Validation</b></sub>
+      <p><sub>Email Security · Threat Intelligence · IOC Validation</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>06 · Wireshark Basic Traffic Analysis</h3>
-      <a href="https://github.com/asmit2704/wireshark-basic-traffic-analysis"><img src="https://img.shields.io/badge/VIEW%20INVESTIGATION-166534?style=flat-square&logo=github&logoColor=white" alt="View Wireshark Analysis" /></a>
+      <a href="https://github.com/asmit2704/wireshark-basic-traffic-analysis">View repository</a>
       <p>A hands-on packet analysis exercise examining common protocols and their observable behaviour during network communication.</p>
       <ul>
-        <li>DNS - Domain name resolution</li>
-        <li>HTTP - Web communication</li>
-        <li>HTTPS/TLS - Encrypted web sessions</li>
-        <li>ICMP - Connectivity testing</li>
+        <li>DNS - Domain name resolution.</li>
+        <li>HTTP - Web communication.</li>
+        <li>HTTPS/TLS - Encrypted web sessions.</li>
+        <li>ICMP - Connectivity testing.</li>
       </ul>
-      <sub><b>Wireshark · Packet Analysis · Network Protocols</b></sub>
+      <p><sub>Wireshark · Packet Analysis · Network Protocols</sub></p>
     </td>
   </tr>
 </table>
@@ -165,100 +164,43 @@ flowchart LR
     class B,C,D,E,F process
 ```
 
-### Project Evidence & Screenshots
+### Investigation Evidence & Documentation
 
-<details>
-<summary><b>Mini SIEM - alert dashboard and detection logic</b></summary>
+The repositories include supporting investigation material. To keep this profile fully text-based, evidence is linked as repository folders and written reports rather than embedded as images.
 
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/mini-siem-python/main/screenshots/alert-dashboard.png" width="88%" alt="Mini SIEM alert dashboard" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/mini-siem-python/main/screenshots/detection-rule.png" width="88%" alt="Mini SIEM detection rule" /></p>
-<p align="center"><a href="https://github.com/asmit2704/mini-siem-python/tree/main/screenshots">View all Mini SIEM evidence</a></p>
-</details>
-
-<details>
-<summary><b>Windows Security Event investigation</b></summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/windows-event-log-analysis/main/screenshots/security-log-overview.png" width="88%" alt="Windows Security log overview" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/windows-event-log-analysis/main/screenshots/event4625.png" width="88%" alt="Windows failed logon event" /></p>
-<p align="center"><a href="https://github.com/asmit2704/windows-event-log-analysis/tree/main/screenshots">View all Windows investigation evidence</a></p>
-</details>
-
-<details>
-<summary><b>Wireshark - network traffic investigation</b></summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/wireshark-basic-traffic-analysis/main/screenshots/dns-analysis.png" width="88%" alt="DNS packet analysis" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/wireshark-basic-traffic-analysis/main/screenshots/http-analysis.png" width="88%" alt="HTTP packet analysis" /></p>
-<p align="center"><a href="https://github.com/asmit2704/wireshark-basic-traffic-analysis/tree/main/screenshots">View all Wireshark evidence</a></p>
-</details>
-
-<details>
-<summary><b>Email header and reputation investigation</b></summary>
-
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/phishing-email-header-analysis/main/screenshots/suspicious-email-header.png" width="88%" alt="Sample suspicious email header" /></p>
-<p align="center"><img src="https://raw.githubusercontent.com/asmit2704/phishing-email-header-analysis/main/screenshots/ip-reputation.png" width="88%" alt="Sender IP reputation analysis" /></p>
-<p align="center"><a href="https://github.com/asmit2704/phishing-email-header-analysis/tree/main/screenshots">View all email investigation evidence</a></p>
-</details>
+| Project | Documentation |
+|---|---|
+| Mini SIEM | [Screenshots and implementation evidence](https://github.com/asmit2704/mini-siem-python/tree/main/screenshots) · [Project README](https://github.com/asmit2704/mini-siem-python#readme) |
+| Windows Event Log Analysis | [Investigation report](https://github.com/asmit2704/windows-event-log-analysis/blob/main/investigation-report.md) · [Evidence folder](https://github.com/asmit2704/windows-event-log-analysis/tree/main/screenshots) |
+| Wireshark Traffic Analysis | [Investigation report](https://github.com/asmit2704/wireshark-basic-traffic-analysis/blob/main/investigation-report.md) · [Evidence folder](https://github.com/asmit2704/wireshark-basic-traffic-analysis/tree/main/screenshots) |
+| Phishing Email Analysis | [Investigation report](https://github.com/asmit2704/phishing-email-header-analysis/blob/main/investigation-report.md) · [Evidence folder](https://github.com/asmit2704/phishing-email-header-analysis/tree/main/screenshots) |
 
 ## Additional Repositories
 
-A broader view of my programming practice, security learning, and academic implementations.
+These repositories show additional programming practice, coursework, and security learning beyond the featured security projects.
 
 | Repository | Focus / current scope |
 |---|---|
-| [SecurePass Analyzer](https://github.com/asmit2704/securepass-analyzer) | CLI password-strength analysis, character-class checks, entropy estimation, suggestions, and a SHA-256 concept demonstration. |
-| [Python Keylogger](https://github.com/asmit2704/python-keylogger) | Educational keyboard-event capture and key-frequency analysis. For controlled, explicitly authorized use on my own machine only. |
-| [LP3](https://github.com/asmit2704/LP3) | Academic implementations: 0/1 and fractional knapsack, Huffman encoding, N-Queens, and machine-learning practicals covering churn and email classification. |
+| [SecurePass Analyzer](https://github.com/asmit2704/securepass-analyzer) | CLI password-strength analysis, character-class checks, entropy estimation, improvement suggestions, and a SHA-256 concept demonstration. |
+| [Python Keylogger](https://github.com/asmit2704/python-keylogger) | Educational keyboard-event capture and key-frequency analysis. Intended only for controlled, explicitly authorized use on my own machine. |
+| [LP3](https://github.com/asmit2704/LP3) | Academic implementations: 0/1 and fractional knapsack, Huffman encoding, N-Queens, and machine-learning practicals involving churn and email-classification datasets. |
 | [Codes](https://github.com/asmit2704/Codes) | Python practice implementations including DFS, BFS, A*, selection sort, Prim's MST, Dijkstra, job scheduling, and N-Queens. |
 | [LP2](https://github.com/asmit2704/LP2) | Small academic practice repository; current public contents are minimal. |
-| [Cybersecurity-Consulting](https://github.com/asmit2704/Cybersecurity-Consulting) | Early-stage repository scaffold; not presented as a completed project. |
-| [ZAP Repository Fork](https://github.com/asmit2704/zaproxy) | Fork of the upstream [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) project. Listed transparently as an upstream fork, not as original software. |
+| [Cybersecurity-Consulting](https://github.com/asmit2704/Cybersecurity-Consulting) | Early-stage repository workspace; not presented as a completed project. |
+| [ZAP repository fork](https://github.com/asmit2704/zaproxy) | Fork of the upstream [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) project. Listed transparently as an upstream fork, not as original software or an independent contribution. |
 
 ## Technical Toolkit
 
-Tools and languages represented in my projects, coursework, or current learning. Badges indicate exposure and project use, not formal certifications.
+The technologies below are represented in my projects, coursework, or current learning. Listing a tool does not imply certification or professional-level proficiency.
 
-**Security, Monitoring & Investigation**
-
-<p>
-  <img src="https://img.shields.io/badge/Splunk-166534?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
-  <img src="https://img.shields.io/badge/Wireshark-166534?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/MITRE%20ATT%26CK-6D28D9?style=flat-square&logoColor=white" alt="MITRE ATT&CK" />
-  <img src="https://img.shields.io/badge/VirusTotal-6D28D9?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal" />
-  <img src="https://img.shields.io/badge/AbuseIPDB-166534?style=flat-square&logoColor=white" alt="AbuseIPDB" />
-</p>
-
-**Programming & Automation**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-166534?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-6D28D9?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%2B%2B-166534?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Bash-292524?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/PowerShell-6D28D9?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/JavaScript-166534?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-</p>
-
-**Systems & Infrastructure**
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-166534?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
-  <img src="https://img.shields.io/badge/Windows-292524?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-6D28D9?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Ubuntu-166534?style=flat-square&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-</p>
-
-**Development & Data**
-
-<p>
-  <img src="https://img.shields.io/badge/React-292524?style=flat-square&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-166534?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Flask-292524?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Django-166534?style=flat-square&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/MongoDB-166534?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-6D28D9?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-292524?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-292524?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
+| Category | Tools and technologies |
+|---|---|
+| Security monitoring & investigation | Splunk, Wireshark, Windows Event Viewer, MITRE ATT&CK, VirusTotal, AbuseIPDB |
+| Programming & scripting | Python, Java, C++, JavaScript, Bash, PowerShell |
+| Operating systems | Linux, Windows, Kali Linux, Ubuntu |
+| Development | React, Node.js, Flask, Django |
+| Data & databases | MongoDB, MySQL, Microsoft SQL Server, NumPy |
+| Developer tools | Git, GitHub, LaTeX, Notion |
 
 ## Research Interests & Graduate Study Direction
 
@@ -266,13 +208,13 @@ Tools and languages represented in my projects, coursework, or current learning.
 
 I am preparing for graduate study in cybersecurity / computer security, with particular interest in programs and research groups working on:
 
-- Systems and cloud security
-- Digital forensics and incident response
-- Security monitoring and detection engineering
-- Confidential computing and trusted execution environments
-- Applied AI for security operations and investigations
+- Systems and cloud security.
+- Digital forensics and incident response.
+- Security monitoring and detection engineering.
+- Confidential computing and trusted execution environments.
+- Applied AI for security operations and investigations.
 
-I want my portfolio to demonstrate more than tool familiarity: the ability to formulate a problem, implement a solution, validate it with evidence, understand its limitations, and communicate the results clearly.
+I want my portfolio to demonstrate more than tool familiarity: the ability to formulate a problem, implement a solution, validate it with evidence, understand its limitations, and communicate results clearly.
 
 ## Development Roadmap
 
@@ -284,28 +226,44 @@ I want my portfolio to demonstrate more than tool familiarity: the ability to fo
 
 ## GitHub Engineering Dashboard
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=asmit2704&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=22C55E&text_color=C9D1D9&icon_color=A78BFA&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmit2704&layout=compact&langs_count=6&exclude_repo=zaproxy&hide_border=true&bg_color=0D1117&title_color=22C55E&text_color=C9D1D9" alt="Top programming languages" />
-</div>
+This dashboard uses GitHub-native links and Markdown tables. It intentionally avoids third-party image cards, remote banners, visitor counters, and externally hosted statistics graphics.
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=asmit2704&bg_color=0D1117&color=C9D1D9&line=22C55E&point=A78BFA&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph" />
-</div>
+| Dashboard view | Open |
+|---|---|
+| Profile overview and contribution calendar | [GitHub profile](https://github.com/asmit2704) |
+| All public repositories | [Repository portfolio](https://github.com/asmit2704?tab=repositories) |
+| Contribution activity | [Contribution graph](https://github.com/asmit2704?tab=overview) |
+| Commit and code history | [Contribution activity](https://github.com/asmit2704?tab=overview) |
+| Public stars and interests | [Starred repositories](https://github.com/asmit2704?tab=stars) |
 
-<sub>Statistics are generated by third-party services and may be temporarily unavailable. The ZAP upstream fork is excluded from the language card to reduce distortion. Language distribution reflects repository contents and should not be treated as a proficiency ranking.</sub>
+### How I Approach Technical Work
+
+```text
+Define the problem
+       |
+       v
+Understand the system and threat model
+       |
+       v
+Build a small, testable implementation
+       |
+       v
+Validate behaviour with logs and evidence
+       |
+       v
+Document findings, limitations, and next steps
+```
+
+For security projects, I aim to make the objective, environment, assumptions, evidence, and limitations clear enough that another person can understand and reproduce the work.
 
 ## Connect
 
 I welcome thoughtful conversations with security engineers, researchers, faculty members, graduate students, and open-source contributors. I'm especially interested in collaboration around defensive security, DFIR, cloud security, and applied security research.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/asmit-patil-544612249/"><img src="https://img.shields.io/badge/LinkedIn-Connect-334155?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:asmitupatil2005@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-166534?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+[LinkedIn](https://www.linkedin.com/in/asmit-patil-544612249/) · [Medium](https://medium.com/@asmitupatil2005) · [Email](mailto:asmitupatil2005@gmail.com)
+
+**Investigate rigorously. Engineer responsibly. Keep learning.**
+
 </div>
-
-<p align="center"><b>Investigate rigorously. Engineer responsibly. Keep learning.</b></p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,55:166534,100:14532D&height=115&section=footer" width="100%" alt="Profile footer" />
-</p>
