@@ -1,112 +1,76 @@
-\<!-- ASMIT PATIL GitHub Profile | Cybersecurity Engineering & Research Native GitHub Markdown | No embedded images or external widgets -->
+# Asmit Patil
 
-\<div align="center">
+**Cybersecurity Engineering | Digital Forensics | Cloud and Systems Security**
 
-# ASMIT PATIL
+Computer Engineering Undergraduate · Pune, India · Class of 2027
 
-### Cybersecurity Engineering | Digital Forensics | Cloud & Systems Security
+[LinkedIn](https://www.linkedin.com/in/asmit-patil-544612249/) · [Medium](https://medium.com/@asmitupatil2005) · [Email](mailto:asmitupatil2005@gmail.com) · [GitHub Repositories](https://github.com/asmit2704?tab=repositories)
 
-**Computer Engineering Undergraduate · Pune, India · Class of 2027**
-
-[LinkedIn](https://www.linkedin.com/in/asmit-patil-544612249/) · [Medium](https://medium.com/@asmitupatil2005) · [Email](mailto\:asmitupatil2005@gmail.com) · [GitHub](https://github.com/asmit2704)
-
-\</div>
+Security work grounded in implementation, investigation, and evidence.
 
 ---
 
-## Navigation
+## Profile
 
-[About](#about) · [Research](#research--publications) · [Projects](#selected-engineering-projects) · [Experience](#experience--leadership) · [Repositories](#complete-repository-index) · [Technical Skills](#technical-capabilities) · [Academics](#graduate-study-direction) · [Dashboard](#github-dashboard)
+I'm Asmit, a B.E. Computer Engineering student at D. Y. Patil College of Engineering, Pune, India, graduating in 2027. My main interests are cybersecurity, security operations, threat detection, incident response, digital forensics, and cloud security.
 
----
+I learn by implementing and investigating. My public work includes a Python SIEM prototype, a Windows forensic triage utility, a developing Splunk home lab, and practical investigations involving Windows event logs, email headers, and network traffic. I am interested in how system behaviour becomes observable evidence, how defenders can detect suspicious activity, and how investigation workflows can be made repeatable.
 
-## About
+My next area of depth is cloud and systems security. I aim to build work with clear problem definitions, defensible technical decisions, reproducible results, and honest documentation of limitations.
 
-I'm Asmit, a B.E. Computer Engineering student at D. Y. Patil College of Engineering, Pune, India, graduating in 2027.
+## Profile overview
 
-My primary interests are cybersecurity, security operations, threat detection, incident response, and digital forensics. I enjoy understanding how attacks manifest across systems, how security telemetry can be used to identify suspicious activity, and how investigations can be translated into reproducible engineering workflows.
+| Area | Details |
+|---|---|
+| Education | B.E. Computer Engineering |
+| Institution | D. Y. Patil College of Engineering, Pune |
+| Expected graduation | 2027 |
+| Primary focus | Cybersecurity, SOC operations, DFIR |
+| Developing focus | Cloud and systems security |
+| Main implementation language | Python |
+| Research interests | Confidential computing, systems security, secure AI, digital investigations |
+| Graduate study target | MS in Cybersecurity or Computer Security, Fall 2028, United States |
 
-My approach to cybersecurity is implementation-driven. I build Python-based security utilities, investigate Windows and network telemetry, experiment with SIEM workflows, and explore ways to automate forensic investigation.
+## Research and publications
 
-I'm currently developing deeper expertise in cloud and systems security, with a long-term direction towards Cloud Security Engineering and security leadership.
+My research interests sit at the intersection of systems security, cloud infrastructure, digital investigations, and secure AI systems.
 
-**Areas of focus**
-
-- Security Operations and Detection Engineering
-- Threat Hunting and Incident Response
-- Digital Forensics and Incident Response (DFIR)
-- Network Security and Traffic Investigation
-- Cloud and Infrastructure Security
-- Security Automation and Applied Research
-
-## Professional Overview
-
-| Profile                      | Details                                             |
-| ---------------------------- | --------------------------------------------------- |
-| Education                    | B.E. Computer Engineering                           |
-| Institution                  | D. Y. Patil College of Engineering, Pune            |
-| Graduation                   | 2027                                                |
-| Location                     | India                                               |
-| Primary domain               | Cybersecurity                                       |
-| Specialisation interests     | SOC, DFIR, Threat Detection, Cloud Security         |
-| Primary programming language | Python                                              |
-| Research interests           | Systems Security, Confidential Computing, Secure AI |
-| Graduate study target        | MS in Cybersecurity / Computer Security, Fall 2028  |
-
----
-
-# Research & Publications
-
-I am interested in applied cybersecurity research, especially problems involving secure infrastructure, intelligent investigation, confidential computing, and digital evidence.
-
-## Selected Research
-
-### 1. AegisConf
+### AegisConf
 
 **Attestation-Bound Runtime Isolation for Multi-Tenant Confidential LLM Serving in Untrusted Clouds**
 
-\<escape> | \</escape> ESIC 2027 · UCSI University · Malaysia
+| Attribute | Detail |
+|---|---|
+| Conference | ESIC 2027, UCSI University, Malaysia |
+| Status | Accepted for oral/full-paper presentation |
+| Scheduled presentation | 14-16 May 2027 |
+| Research focus | Confidential computing, remote attestation, runtime isolation, multi-tenant LLM serving |
+| Technical context | Intel TDX, AMD SEV-SNP, eBPF, Kubernetes, vLLM |
 
-| Attribute          | Details                                                         |
-| ------------------ | --------------------------------------------------------------- |
-| Status             | Accepted for oral/full-paper presentation                       |
-| Presentation dates | 14-16 May 2027                                                  |
-| Research domain    | Confidential Computing and Secure AI Infrastructure             |
-| Core themes        | Remote Attestation, Runtime Isolation, Multi-Tenant LLM Serving |
-| Technical context  | Intel TDX, AMD SEV-SNP, eBPF, Kubernetes, vLLM                  |
+The conference recommended the paper for possible inclusion in IEEE Xplore proceedings. Final proceedings publication and indexing are not represented as confirmed.
 
-**Research objective**
+### Published research
 
-Investigate how attestation-bound security mechanisms and runtime enforcement can strengthen the isolation and trust properties of multi-tenant confidential LLM serving in untrusted cloud environments.
+Two papers associated with ICTIS 2026 were published in Springer Lecture Notes in Networks and Systems (LNNS). Add the final publisher pages, exact titles, and DOI links here so each publication can be independently verified.
 
-The paper was recommended by the conference for possible IEEE Xplore proceedings submission. Final publication and indexing are subject to official proceedings confirmation.
-
-### 2. Insider Threat Detection and UEBA
+One of the associated research topics is:
 
 **An Adversarial Evaluation of Stealthy Insider Attacks and UEBA-Based Defensive Detection in Enterprise Environments**
 
-- Conference: ICTIS 2026
-- Proceedings: Springer Lecture Notes in Networks and Systems (LNNS)
-- Research focus: Insider threat behaviour, adversarial evaluation, user and entity behaviour analytics, defensive detection.
+Research areas include insider threat behaviour, adversarial evaluation, user and entity behaviour analytics, and defensive detection.
 
-### 3. Additional Published Research
+### Other research directions
 
-Two papers associated with ICTIS 2026 were published in Springer LNNS proceedings.
+| Research direction | Focus |
+|---|---|
+| ForensiGraph | Attack investigation graphs for live endpoint response and evidence correlation. |
+| SwarmForensics | Multi-agent approaches to cloud forensic reconstruction. |
+| GreenSec-DBO | Dung Beetle Optimization, post-quantum cryptography, and carbon-aware scheduling. |
+| SecureLLM | Secure AI system design and security-oriented LLM applications. |
 
-Publisher records, DOI links, and individual paper titles should be added alongside their official publication pages.
+These are research and engineering directions at different stages of development. They are not all completed or published systems.
 
-## Research Projects and Directions
-
-| Research direction | Focus                                                                             |
-| ------------------ | --------------------------------------------------------------------------------- |
-| ForensiGraph       | Attack investigation graphs for live endpoint response and evidence correlation.  |
-| SwarmForensics     | Multi-agent approaches to autonomous cloud forensic reconstruction.               |
-| GreenSec-DBO       | Dung Beetle Optimization, post-quantum cryptography, and carbon-aware scheduling. |
-| SecureLLM          | Secure AI system design and security-oriented LLM applications.                   |
-
-These are research and engineering directions at different stages of development, not all completed or published systems.
-
-## Research Interests
+### Research interests
 
 - Cloud and systems security
 - Confidential computing and trusted execution environments
@@ -117,92 +81,84 @@ These are research and engineering directions at different stages of development
 
 ---
 
-# Selected Engineering Projects
+## Selected engineering projects
 
-The following projects represent my practical development work. I distinguish implemented functionality from developing lab environments and academic exercises.
+The project descriptions below distinguish implemented functionality from developing lab scenarios.
 
-## 01. Mini SIEM - Detection and Alerting Platform
+### 1. Mini SIEM Detection and Alerting Platform
 
-**Repository:** [mini-siem-python](https://github.com/asmit2704/mini-siem-python)
+[Repository](https://github.com/asmit2704/mini-siem-python) · [Screenshots and output evidence](https://github.com/asmit2704/mini-siem-python/tree/main/screenshots)
 
-A Python-based SIEM prototype that processes authentication and Windows security logs, evaluates detection rules, classifies alerts, references MITRE ATT&CK techniques, and generates incident reports.
+A Python prototype that reads sample authentication and Windows security logs, evaluates detection rules, classifies alerts, maps selected detections to MITRE ATT&CK, and writes an incident report.
 
-**Implemented functionality**
+**Implemented areas**
 
-- SSH brute-force detection from authentication logs.
-- Windows user-creation detection.
-- Privileged-login detection.
-- Severity-based alert classification.
-- MITRE ATT&CK technique references.
-- Automated text-based incident reports.
+- SSH brute-force detection based on repeated failed-password events from a source IP.
+- Windows user-creation and privileged-login detection rules.
+- Severity-labelled alert output.
+- MITRE ATT&CK references for selected detections.
+- Text-based incident report generation.
 
-**Technology:** Python, Regular Expressions, Log Analysis, MITRE ATT&CK.
+**Technical areas:** Python, log parsing, regular expressions, detection logic, MITRE ATT&CK.
 
-**Detection workflow**
+**Detection flow**
 
 ```mermaid
 flowchart TD
-    A["Authentication Logs"] --> C["Log Parser"]
-    B["Windows Security Logs"] --> C
-    C --> D["Detection Rules"]
-    D --> E["Severity Classification"]
-    E --> F["MITRE ATT&CK Mapping"]
-    F --> G["Incident Report"]
+    A[Authentication logs] --> C[Log parser]
+    B[Windows security logs] --> C
+    C --> D[Detection rules]
+    D --> E[Severity classification]
+    E --> F[MITRE ATT&CK mapping]
+    F --> G[Incident report]
 ```
 
-**Repository evidence:** [Implementation](https://github.com/asmit2704/mini-siem-python) · [Screenshots](https://github.com/asmit2704/mini-siem-python/tree/main/screenshots)
+### 2. Automated Forensic Triage Collector
 
-## 02. Automated Forensic Triage Collector
+[Repository](https://github.com/asmit2704/automated-forensic-triage-collector)
 
-**Repository:** [automated-forensic-triage-collector](https://github.com/asmit2704/automated-forensic-triage-collector)
+A Windows-focused DFIR utility for collecting selected host artefacts during authorised investigations and packaging the results into a timestamped archive.
 
-A Windows-focused DFIR utility designed to automate the collection of selected host artefacts during authorised investigations.
+**Collection scope**
 
-**Implemented collection areas**
+- System and user information
+- Running processes
+- Network configuration and active connections
+- Windows event logs
+- Registry information
+- Timestamped compressed collection output
 
-- System information.
-- User information.
-- Running processes.
-- Network configuration and active connections.
-- Windows event logs.
-- Registry information.
-- Timestamped compressed collection archives.
+**Technical areas:** Python, Windows, system inspection, digital forensics, incident response.
 
-**Technology:** Python, Windows, System Inspection, Digital Forensics.
-
-**Collection workflow**
+**Collection flow**
 
 ```mermaid
 flowchart TD
-    A["Start Triage Collection"] --> B["System Information"]
-    A --> C["Process Information"]
-    A --> D["Network Information"]
-    A --> E["Windows Event Logs"]
-    A --> F["Registry Information"]
-    B --> G["Collection Output"]
+    A[Start triage collection] --> B[System and user information]
+    A --> C[Process information]
+    A --> D[Network information]
+    A --> E[Windows event logs]
+    A --> F[Registry information]
+    B --> G[Collection output]
     C --> G
     D --> G
     E --> G
     F --> G
-    G --> H["Timestamped Archive"]
+    G --> H[Timestamped archive]
 ```
 
-**Repository:** [View source code and documentation](https://github.com/asmit2704/automated-forensic-triage-collector)
+### 3. SOC Detection Engineering Lab
 
-## 03. SOC Detection Engineering Lab
+[Repository](https://github.com/asmit2704/SOC-Detection-Engineering-Lab)
 
-**Repository:** [SOC-Detection-Engineering-Lab](https://github.com/asmit2704/SOC-Detection-Engineering-Lab)
+A developing home lab for controlled attack simulation, Linux log collection, Splunk ingestion, detection development, and incident investigation.
 
-A developing home SOC environment designed around controlled attack simulation, log collection, Splunk ingestion, detection engineering, and investigation workflows.
-
-**Lab components**
-
-| Component         | Role                                  |
-| ----------------- | ------------------------------------- |
-| Kali Linux        | Controlled security testing           |
-| Ubuntu Server     | Log-generating victim environment     |
-| Splunk Enterprise | SIEM, log ingestion and investigation |
-| VirtualBox        | Lab virtualisation                    |
+| Component | Role |
+|---|---|
+| Kali Linux | Controlled security testing |
+| Ubuntu Server | Log-generating system |
+| Splunk Enterprise | SIEM, log ingestion, search, and investigation |
+| VirtualBox | Lab virtualisation |
 
 **Documented scenarios**
 
@@ -212,163 +168,147 @@ A developing home SOC environment designed around controlled attack simulation, 
 - Reverse-shell activity
 - Log investigation and detection development
 
-The repository currently documents the architecture and setup. Individual detection rules and Splunk searches are still being developed.
+The repository currently documents the lab architecture and setup. Individual detection rules and Splunk searches are still being expanded.
 
-**Repository:** [View SOC Lab](https://github.com/asmit2704/SOC-Detection-Engineering-Lab)
+### 4. Windows Event Log Analysis
 
-## 04. Windows Event Log Analysis
-
-**Repository:** [windows-event-log-analysis](https://github.com/asmit2704/windows-event-log-analysis)
+[Repository](https://github.com/asmit2704/windows-event-log-analysis) · [Investigation report](https://github.com/asmit2704/windows-event-log-analysis/blob/main/investigation-report.md) · [Evidence folder](https://github.com/asmit2704/windows-event-log-analysis/tree/main/screenshots)
 
 A practical investigation of Windows Security logs, focused on authentication activity, privileged access, and security event interpretation.
 
-| Event ID | Event                       |
-| -------- | --------------------------- |
-| 4624     | Successful Logon            |
-| 4625     | Failed Logon                |
-| 4634     | Logoff                      |
-| 4672     | Special Privileges Assigned |
+| Event ID | Event |
+|---|---|
+| `4624` | Successful logon |
+| `4625` | Failed logon |
+| `4634` | Logoff |
+| `4672` | Special privileges assigned |
 
-**Technology:** Windows 11, Event Viewer, Windows Security Logs.
+**Technical areas:** Windows 11, Event Viewer, Windows Security logs, investigation reporting.
 
-**Documentation:** [Investigation Report](https://github.com/asmit2704/windows-event-log-analysis/blob/main/investigation-report.md)
+### 5. Phishing Email Header Analysis
 
-## 05. Phishing Email Header Analysis
+[Repository](https://github.com/asmit2704/phishing-email-header-analysis) · [Investigation report](https://github.com/asmit2704/phishing-email-header-analysis/blob/main/investigation-report.md) · [Evidence folder](https://github.com/asmit2704/phishing-email-header-analysis/tree/main/screenshots)
 
-**Repository:** [phishing-email-header-analysis](https://github.com/asmit2704/phishing-email-header-analysis)
-
-An email investigation exercise focused on analysing sender authentication, message headers, IP reputation, and URL indicators.
+An email investigation exercise covering header inspection, sender authentication, sender-IP reputation, URL review, and written findings. The current report documents a legitimate baseline message and a simulated phishing-themed test message.
 
 **Investigation areas**
 
-- SPF validation.
-- DKIM validation.
-- DMARC validation.
-- Sender IP investigation.
-- AbuseIPDB reputation analysis.
-- VirusTotal checks.
-- URL investigation and reporting.
+- SPF, DKIM, and DMARC validation
+- Sender IP and domain inspection
+- AbuseIPDB and VirusTotal reputation checks
+- URL review and investigation notes
 
-The current report documents a legitimate baseline email and a simulated phishing-themed test email.
+**Technical areas:** Email security, authentication records, threat intelligence, IOC review.
 
-**Technology:** Email Security, Threat Intelligence, SPF, DKIM, DMARC.
+### 6. Wireshark Basic Traffic Analysis
 
-**Documentation:** [Investigation Report](https://github.com/asmit2704/phishing-email-header-analysis/blob/main/investigation-report.md)
+[Repository](https://github.com/asmit2704/wireshark-basic-traffic-analysis) · [Investigation report](https://github.com/asmit2704/wireshark-basic-traffic-analysis/blob/main/investigation-report.md) · [Evidence folder](https://github.com/asmit2704/wireshark-basic-traffic-analysis/tree/main/screenshots)
 
-## 06. Wireshark Network Traffic Analysis
+A packet-analysis exercise examining common protocols and their observable behaviour during network communication.
 
-**Repository:** [wireshark-basic-traffic-analysis](https://github.com/asmit2704/wireshark-basic-traffic-analysis)
-
-A practical packet analysis exercise involving common network protocols and their behaviour during communication.
-
-| Protocol    | Investigation          |
-| ----------- | ---------------------- |
-| DNS         | Domain resolution      |
-| HTTP        | Web communication      |
+| Protocol | Investigation focus |
+|---|---|
+| DNS | Domain name resolution |
+| HTTP | Web communication and visible request data |
 | HTTPS / TLS | Encrypted web sessions |
-| ICMP        | Network connectivity   |
+| ICMP | Connectivity testing |
 
-**Technology:** Wireshark, Packet Capture, Network Protocol Analysis.
-
-**Documentation:** [Investigation Report](https://github.com/asmit2704/wireshark-basic-traffic-analysis/blob/main/investigation-report.md)
+**Technical areas:** Wireshark, packet capture, protocol analysis, Windows networking.
 
 ---
 
-# Experience & Leadership
+## Experience and leadership
 
-## Cybersecurity Internship
-
-**Preskilet - Cybersecurity Intern**
+### Preskilet - Cybersecurity Intern
 
 - Completed a one-month cybersecurity internship.
 - Worked on a security assessment of Preskilet.com.
 - Gained practical exposure to website security assessment and vulnerability evaluation.
 
-## Technical and Community Engagement
+### Technical and community involvement
 
-| Organisation              | Role                   | Period              |
-| ------------------------- | ---------------------- | ------------------- |
-| ACES                      | Management Coordinator | Aug 2024 - Aug 2025 |
-| ACM                       | Student Volunteer      | Student involvement |
-| GirlScript Summer of Code | Contributor            | May 2025 - Aug 2025 |
-| Internshala               | Student Partner        | Student engagement  |
-
----
-
-# Complete Repository Index
-
-This index covers the other public repositories on my GitHub profile, excluding the profile repository and the repositories I have chosen not to showcase here.
-
-## Cybersecurity and Security Engineering
-
-| Repository                                                                                              | Description                                                                                                   |
-| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [mini-siem-python](https://github.com/asmit2704/mini-siem-python)                                       | Python SIEM prototype, authentication log analysis, Windows detection rules, and incident reporting.          |
-| [automated-forensic-triage-collector](https://github.com/asmit2704/automated-forensic-triage-collector) | Windows forensic triage and timestamped artefact collection.                                                  |
-| [SOC-Detection-Engineering-Lab](https://github.com/asmit2704/SOC-Detection-Engineering-Lab)             | Developing Splunk SOC lab and documented detection scenarios.                                                 |
-| [windows-event-log-analysis](https://github.com/asmit2704/windows-event-log-analysis)                   | Windows Security event investigation and authentication monitoring.                                           |
-| [phishing-email-header-analysis](https://github.com/asmit2704/phishing-email-header-analysis)           | Email header investigation, sender authentication, and IP reputation.                                         |
-| [wireshark-basic-traffic-analysis](https://github.com/asmit2704/wireshark-basic-traffic-analysis)       | DNS, HTTP, HTTPS, and ICMP traffic analysis.                                                                  |
-| [securepass-analyzer](https://github.com/asmit2704/securepass-analyzer)                                 | Password strength evaluation, entropy estimation, and improvement suggestions.                                |
-| [python-keylogger](https://github.com/asmit2704/python-keylogger)                                       | Educational keyboard-event capture and key-frequency analysis, for authorised testing on my own machine only. |
-| [Cybersecurity-Consulting](https://github.com/asmit2704/Cybersecurity-Consulting)                       | Early-stage repository workspace.                                                                             |
-
-## Algorithms and Academic Programming
-
-| Repository                                  | Description                                                                                            |
-| ------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| [LP3](https://github.com/asmit2704/LP3)     | DAA implementations, knapsack algorithms, Huffman encoding, N-Queens, and machine-learning practicals. |
-| [Codes](https://github.com/asmit2704/Codes) | DFS, BFS, A\*, selection sort, Prim's MST, Dijkstra, job scheduling, and N-Queens implementations.     |
-| [LP2](https://github.com/asmit2704/LP2)     | Small academic practice repository.                                                                    |
-
-## Open Source
-
-[**ZAP by Checkmarx - Repository Fork**](https://github.com/asmit2704/zaproxy)
-
-A fork of the upstream [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) project. It is included for transparency and exploration, not presented as an original implementation or independent contribution.
+| Organisation | Role | Period |
+|---|---|---|
+| ACES | Management Coordinator | August 2024 - August 2025 |
+| ACM | Student Volunteer | Student involvement |
+| GirlScript Summer of Code | Contributor | May 2025 - August 2025 |
+| Internshala | Student Partner | Student engagement |
 
 ---
 
-# Technical Capabilities
+## Complete repository index
 
-The following technologies are represented in my projects, practical work, or current learning. This is a summary of technical exposure, not a claim of certification or professional-level expertise in every listed tool.
+This index covers the other public repositories on my GitHub profile, excluding the profile repository, SaralSeva, ImageForensics, and VideoForensics.
 
-| Domain                | Technologies                         |
-| --------------------- | ------------------------------------ |
-| Security Monitoring   | Splunk, Windows Event Viewer         |
-| Network Investigation | Wireshark, Networking Fundamentals   |
-| Threat Intelligence   | VirusTotal, AbuseIPDB                |
-| Security Frameworks   | MITRE ATT&CK                         |
-| Programming           | Python, Java, C++                    |
-| Scripting             | Bash, PowerShell, JavaScript         |
-| Operating Systems     | Linux, Windows, Kali Linux, Ubuntu   |
-| Web Technologies      | HTML, CSS, React, Node.js            |
-| Frameworks            | Flask, Django                        |
-| Databases             | MongoDB, MySQL, Microsoft SQL Server |
-| Development Tools     | Git, GitHub, LaTeX, Notion           |
+### Cybersecurity and security engineering
 
-## Technical Development Priorities
+| Repository | Description |
+|---|---|
+| [mini-siem-python](https://github.com/asmit2704/mini-siem-python) | Python SIEM prototype, authentication log analysis, Windows detection rules, and incident reporting. |
+| [automated-forensic-triage-collector](https://github.com/asmit2704/automated-forensic-triage-collector) | Windows forensic triage and timestamped artefact collection. |
+| [SOC-Detection-Engineering-Lab](https://github.com/asmit2704/SOC-Detection-Engineering-Lab) | Developing Splunk SOC lab and documented detection scenarios. |
+| [windows-event-log-analysis](https://github.com/asmit2704/windows-event-log-analysis) | Windows Security event investigation and authentication monitoring. |
+| [phishing-email-header-analysis](https://github.com/asmit2704/phishing-email-header-analysis) | Email-header investigation, sender authentication, and IP reputation. |
+| [wireshark-basic-traffic-analysis](https://github.com/asmit2704/wireshark-basic-traffic-analysis) | DNS, HTTP, HTTPS, and ICMP traffic analysis. |
+| [securepass-analyzer](https://github.com/asmit2704/securepass-analyzer) | Password-strength evaluation, entropy estimation, and improvement suggestions. |
+| [python-keylogger](https://github.com/asmit2704/python-keylogger) | Educational keyboard-event capture and key-frequency analysis, for authorised testing on my own machine only. |
+| [Cybersecurity-Consulting](https://github.com/asmit2704/Cybersecurity-Consulting) | Early-stage repository workspace. |
+
+### Algorithms and academic programming
+
+| Repository | Description |
+|---|---|
+| [LP3](https://github.com/asmit2704/LP3) | DAA implementations, knapsack algorithms, Huffman encoding, N-Queens, and machine-learning practicals. |
+| [Codes](https://github.com/asmit2704/Codes) | DFS, BFS, A*, selection sort, Prim's MST, Dijkstra, job scheduling, and N-Queens implementations. |
+| [LP2](https://github.com/asmit2704/LP2) | Small academic practice repository. |
+
+### Open-source reference
+
+[ZAP repository fork](https://github.com/asmit2704/zaproxy) is a fork of the upstream [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) project. It is listed transparently as a fork, not as an original implementation or independent contribution.
+
+---
+
+## Technical capabilities
+
+The technologies below are represented in my projects, coursework, or current learning. Listing a tool does not imply certification or professional-level proficiency.
+
+| Domain | Technologies |
+|---|---|
+| Security monitoring | Splunk, Windows Event Viewer |
+| Network investigation | Wireshark, networking fundamentals |
+| Threat intelligence | VirusTotal, AbuseIPDB |
+| Security frameworks | MITRE ATT&CK |
+| Programming | Python, Java, C++ |
+| Scripting | Bash, PowerShell, JavaScript |
+| Operating systems | Linux, Windows, Kali Linux, Ubuntu |
+| Web technologies | HTML, CSS, React, Node.js |
+| Frameworks | Flask, Django |
+| Databases | MongoDB, MySQL, Microsoft SQL Server |
+| Data tools | NumPy |
+| Developer tools | Git, GitHub, LaTeX, Notion |
+
+### Current technical development priorities
 
 **Deepening existing skills**
 
-- Python for security automation.
-- Windows internals and forensic investigation.
-- Splunk and detection engineering.
-- Network protocol analysis.
-- Linux system administration.
+- Python for security automation
+- Windows internals and forensic investigation
+- Splunk and detection engineering
+- Network protocol analysis
+- Linux system administration
 
-**Building additional expertise**
+**Developing additional expertise**
 
-- Cloud infrastructure security.
-- Identity and access management.
-- Cloud-native workload protection.
-- Infrastructure as Code security.
-- Container and runtime security.
-- Secure systems architecture.
+- Cloud infrastructure security
+- Identity and access management
+- Cloud-native workload protection
+- Infrastructure as Code security
+- Container and runtime security
+- Secure systems architecture
 
 ---
 
-# Graduate Study Direction
+## Graduate study direction
 
 **Target: Fall 2028 | United States**
 
@@ -376,28 +316,26 @@ My objective is to pursue an MS in Cybersecurity or Computer Security, with a fo
 
 ### Areas of academic interest
 
-- Cloud and Systems Security
-- Digital Forensics and Incident Response
-- Network and Infrastructure Security
-- Confidential Computing
-- Threat Detection and Security Operations
-- Secure AI Systems
+- Cloud and systems security
+- Digital forensics and incident response
+- Network and infrastructure security
+- Confidential computing
+- Threat detection and security operations
+- Secure AI systems
 
 ### Portfolio development roadmap
 
-| Period    | Primary objective                                            | Expected evidence                                                                        |
-| --------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------- |
-| 2027      | Complete undergraduate degree and strengthen technical depth | Final academic record, substantial projects, research papers, meaningful work experience |
-| 2027-2028 | Develop cloud-security and systems-security expertise        | Implemented cloud security projects, technical reports, research contributions           |
-| 2028      | Prepare graduate applications                                | Research portfolio, SOP, LORs, CV, academic documentation                                |
+| Period | Primary objective | Evidence to develop |
+|---|---|---|
+| 2027 | Complete undergraduate degree and strengthen technical depth | Final academic record, substantial projects, research papers, meaningful work experience |
+| 2027-2028 | Develop cloud-security and systems-security expertise | Implemented cloud-security projects, technical reports, research contributions |
+| 2028 | Prepare graduate applications | Research portfolio, SOP, LORs, CV, academic documentation |
 
 My priority is to develop substantive work that demonstrates technical reasoning, independent implementation, research ability, and professional maturity.
 
 ---
 
-# Engineering Principles
-
-My approach to technical projects follows a repeatable process.
+## Engineering approach
 
 ```text
 01. Define the security problem
@@ -419,46 +357,37 @@ I aim to document projects with clear objectives, environment requirements, setu
 
 ---
 
-# GitHub Dashboard
+## GitHub dashboard
 
-A native GitHub dashboard without external statistics services or embedded images.
+A native GitHub dashboard using repository and activity links. No embedded images, banners, visitor counters, or third-party statistics services are used.
 
-| Dashboard               | Link                                                                  |
-| ----------------------- | --------------------------------------------------------------------- |
-| Profile overview        | [Open Profile](https://github.com/asmit2704)                          |
-| All public repositories | [Repository Portfolio](https://github.com/asmit2704?tab=repositories) |
-| Contribution calendar   | [Contribution Activity](https://github.com/asmit2704?tab=overview)    |
-| Starred projects        | [Public Stars](https://github.com/asmit2704?tab=stars)                |
-| Recent public activity  | [Activity Overview](https://github.com/asmit2704)                     |
+| Dashboard | Link |
+|---|---|
+| Profile overview | [Open profile](https://github.com/asmit2704) |
+| All public repositories | [Repository portfolio](https://github.com/asmit2704?tab=repositories) |
+| Contribution calendar | [Contribution activity](https://github.com/asmit2704?tab=overview) |
+| Starred projects | [Public stars](https://github.com/asmit2704?tab=stars) |
 
-## What I Am Looking to Collaborate On
+## Collaboration
 
-- Open-source cybersecurity engineering.
-- Security monitoring and detection tooling.
-- Threat hunting and incident response.
-- Digital forensics and investigation automation.
-- Cloud security and secure infrastructure.
-- Applied cybersecurity research.
+I am interested in meaningful collaboration involving:
 
----
+- Open-source cybersecurity engineering
+- Security monitoring and detection tooling
+- Threat hunting and incident response
+- Digital forensics and investigation automation
+- Cloud security and secure infrastructure
+- Applied cybersecurity research
 
-# Contact
+## Contact
 
 I welcome professional conversations with cybersecurity engineers, research collaborators, faculty members, graduate students, and open-source contributors.
 
-**Professional profiles**
-
 - LinkedIn: [linkedin.com/in/asmit-patil-544612249](https://www.linkedin.com/in/asmit-patil-544612249/)
 - Medium: [medium.com/@asmitupatil2005](https://medium.com/@asmitupatil2005)
-- Email: [asmitupatil2005@gmail.com](mailto\:asmitupatil2005@gmail.com)
+- Email: [asmitupatil2005@gmail.com](mailto:asmitupatil2005@gmail.com)
 - GitHub: [github.com/asmit2704](https://github.com/asmit2704)
-
-\<div align="center">
-
-**Build with purpose. Investigate with evidence. Engineer for security.**
-
-\</div>
 
 ---
 
-*Profile last reviewed: December 2026.*
+*Profile reviewed: December 2026.*
