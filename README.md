@@ -29,7 +29,7 @@ My next area of depth is cloud and systems security. I aim to build work with cl
 | Developing focus | Cloud and systems security |
 | Main implementation language | Python |
 | Research interests | Confidential computing, systems security, secure AI, digital investigations |
-| Graduate study target | MS in Cybersecurity or Computer Security, Fall 2028, United States |
+| Graduate study target | MS in Cybersecurity or Computer Security, target 2028 |
 
 ## Research and publications
 
@@ -310,7 +310,7 @@ The technologies below are represented in my projects, coursework, or current le
 
 ## Graduate study direction
 
-**Target: Fall 2028 | United States**
+**Target: 2028**
 
 My objective is to pursue an MS in Cybersecurity or Computer Security, with a focus on programmes that combine strong systems foundations, research opportunities, and practical security engineering.
 
