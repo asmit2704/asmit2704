@@ -1,22 +1,22 @@
 # Asmit Patil
 
-**Cybersecurity Engineering | Digital Forensics | Cloud and Systems Security**
+**Cybersecurity Engineering | Security Operations | Digital Forensics | Cloud Security**
 
-Computer Engineering Undergraduate · Pune, India · Class of 2027
+B.E. Computer Engineering · D. Y. Patil College of Engineering, Pune · Class of 2027
 
-[LinkedIn](https://www.linkedin.com/in/asmit-patil-544612249/) · [Medium](https://medium.com/@asmitupatil2005) · [Email](mailto:asmitupatil2005@gmail.com) · [GitHub Repositories](https://github.com/asmit2704?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/asmit-patil-544612249/) · [Medium](https://medium.com/@asmitupatil2005) · [Email](mailto:asmitupatil2005@gmail.com) · [GitHub repositories](https://github.com/asmit2704?tab=repositories)
 
-Security work grounded in implementation, investigation, and evidence.
+*Practical security engineering, investigation, and research.*
 
 ---
 
-## Profile
+## About
 
-I'm Asmit, a B.E. Computer Engineering student at D. Y. Patil College of Engineering, Pune, India, graduating in 2027. My main interests are cybersecurity, security operations, threat detection, incident response, digital forensics, and cloud security.
+I'm Asmit, a Computer Engineering undergraduate at D. Y. Patil College of Engineering, Pune, India. My work and technical interests are centred on cybersecurity, security operations, threat detection, incident response, digital forensics, and cloud security.
 
-I learn by implementing and investigating. My public work includes a Python SIEM prototype, a Windows forensic triage utility, a developing Splunk home lab, and practical investigations involving Windows event logs, email headers, and network traffic. I am interested in how system behaviour becomes observable evidence, how defenders can detect suspicious activity, and how investigation workflows can be made repeatable.
+I learn by building and investigating. My public work includes a Python SIEM prototype, a Windows forensic triage utility, a developing Splunk home lab, and practical investigations involving Windows event logs, email headers, and network traffic. I am interested in how system activity becomes observable evidence, how defenders can detect suspicious behaviour, and how investigation workflows can be made repeatable.
 
-My next area of depth is cloud and systems security. I aim to build work with clear problem definitions, defensible technical decisions, reproducible results, and honest documentation of limitations.
+I value clear problem definitions, careful technical implementation, reproducible results, and honest documentation of limitations.
 
 ## Profile overview
 
@@ -26,10 +26,9 @@ My next area of depth is cloud and systems security. I aim to build work with cl
 | Institution | D. Y. Patil College of Engineering, Pune |
 | Expected graduation | 2027 |
 | Primary focus | Cybersecurity, SOC operations, DFIR |
-| Developing focus | Cloud and systems security |
+| Technical interests | Cloud security, systems security, threat detection |
 | Main implementation language | Python |
 | Research interests | Confidential computing, systems security, secure AI, digital investigations |
-| Graduate study target | MS in Cybersecurity or Computer Security, target 2028 |
 
 ## Research and publications
 
@@ -51,35 +50,24 @@ The conference recommended the paper for possible inclusion in IEEE Xplore proce
 
 ### Published research
 
-Two papers associated with ICTIS 2026 were published in Springer Lecture Notes in Networks and Systems (LNNS). Add the final publisher pages, exact titles, and DOI links here so each publication can be independently verified.
+Two papers associated with ICTIS 2026 were published in Springer Lecture Notes in Networks and Systems (LNNS). Publisher pages, exact titles, and DOI links can be added here to make each publication independently verifiable.
 
-One of the associated research topics is:
+One associated research topic is:
 
 **An Adversarial Evaluation of Stealthy Insider Attacks and UEBA-Based Defensive Detection in Enterprise Environments**
 
 Research areas include insider threat behaviour, adversarial evaluation, user and entity behaviour analytics, and defensive detection.
 
-### Other research directions
+### Research work in progress
 
-| Research direction | Focus |
+| Project | Research focus |
 |---|---|
 | ForensiGraph | Attack investigation graphs for live endpoint response and evidence correlation. |
 | SwarmForensics | Multi-agent approaches to cloud forensic reconstruction. |
 | GreenSec-DBO | Dung Beetle Optimization, post-quantum cryptography, and carbon-aware scheduling. |
 | SecureLLM | Secure AI system design and security-oriented LLM applications. |
 
-These are research and engineering directions at different stages of development. They are not all completed or published systems.
-
-### Research interests
-
-- Cloud and systems security
-- Confidential computing and trusted execution environments
-- Endpoint investigation and forensic evidence correlation
-- Runtime security and workload isolation
-- AI-assisted threat investigation
-- Security automation and detection engineering
-
----
+These projects are at different stages of development. They are not all completed or published systems.
 
 ## Selected engineering projects
 
@@ -234,8 +222,6 @@ A packet-analysis exercise examining common protocols and their observable behav
 | GirlScript Summer of Code | Contributor | May 2025 - August 2025 |
 | Internshala | Student Partner | Student engagement |
 
----
-
 ## Complete repository index
 
 This index covers the other public repositories on my GitHub profile, excluding the profile repository, SaralSeva, ImageForensics, and VideoForensics.
@@ -266,8 +252,6 @@ This index covers the other public repositories on my GitHub profile, excluding 
 
 [ZAP repository fork](https://github.com/asmit2704/zaproxy) is a fork of the upstream [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) project. It is listed transparently as a fork, not as an original implementation or independent contribution.
 
----
-
 ## Technical capabilities
 
 The technologies below are represented in my projects, coursework, or current learning. Listing a tool does not imply certification or professional-level proficiency.
@@ -287,53 +271,17 @@ The technologies below are represented in my projects, coursework, or current le
 | Data tools | NumPy |
 | Developer tools | Git, GitHub, LaTeX, Notion |
 
-### Current technical development priorities
-
-**Deepening existing skills**
+## Current technical interests
 
 - Python for security automation
 - Windows internals and forensic investigation
 - Splunk and detection engineering
 - Network protocol analysis
 - Linux system administration
-
-**Developing additional expertise**
-
-- Cloud infrastructure security
+- Cloud infrastructure and workload security
 - Identity and access management
-- Cloud-native workload protection
-- Infrastructure as Code security
 - Container and runtime security
 - Secure systems architecture
-
----
-
-## Graduate study direction
-
-**Target: 2028**
-
-My objective is to pursue an MS in Cybersecurity or Computer Security, with a focus on programmes that combine strong systems foundations, research opportunities, and practical security engineering.
-
-### Areas of academic interest
-
-- Cloud and systems security
-- Digital forensics and incident response
-- Network and infrastructure security
-- Confidential computing
-- Threat detection and security operations
-- Secure AI systems
-
-### Portfolio development roadmap
-
-| Period | Primary objective | Evidence to develop |
-|---|---|---|
-| 2027 | Complete undergraduate degree and strengthen technical depth | Final academic record, substantial projects, research papers, meaningful work experience |
-| 2027-2028 | Develop cloud-security and systems-security expertise | Implemented cloud-security projects, technical reports, research contributions |
-| 2028 | Prepare graduate applications | Research portfolio, SOP, LORs, CV, academic documentation |
-
-My priority is to develop substantive work that demonstrates technical reasoning, independent implementation, research ability, and professional maturity.
-
----
 
 ## Engineering approach
 
@@ -354,8 +302,6 @@ My priority is to develop substantive work that demonstrates technical reasoning
 ```
 
 I aim to document projects with clear objectives, environment requirements, setup instructions, architecture, test evidence, limitations, and reproducible execution steps.
-
----
 
 ## GitHub dashboard
 
@@ -380,8 +326,6 @@ I am interested in meaningful collaboration involving:
 - Applied cybersecurity research
 
 ## Contact
-
-I welcome professional conversations with cybersecurity engineers, research collaborators, faculty members, graduate students, and open-source contributors.
 
 - LinkedIn: [linkedin.com/in/asmit-patil-544612249](https://www.linkedin.com/in/asmit-patil-544612249/)
 - Medium: [medium.com/@asmitupatil2005](https://medium.com/@asmitupatil2005)
